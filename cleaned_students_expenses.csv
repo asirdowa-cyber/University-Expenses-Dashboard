@@ -1,0 +1,46 @@
+gender,age,study_year,living,scholarship,part_time_job,transporting,smoking,drinks,games_and_hobbies,cosmetics_and_self_care,monthly_subscription,monthly_expenses,age_group,expense_category
+Female,21,2.0,Home,No,No,No,No,No,No,Yes,No,150.0,18-22,Low Expenses
+Male,25,3.0,Hostel,No,Yes,Motorcycle,No,No,Yes,Yes,Yes,220.0,23-25,High Expenses
+Male,23,2.0,Home,Yes,No,No,No,No,No,No,Unknown,180.0,23-25,Moderate Expenses
+Male,19,3.0,Hostel,No,No,Motorcycle,No,No,Yes,Yes,Yes,200.0,18-22,Moderate Expenses
+Female,19,2.0,Home,No,No,Motorcycle,No,No,No,Yes,No,300.0,18-22,Very High Expenses
+Male,22,3.0,Hostel,No,Yes,Car,Unknown,Yes,Yes,No,No,150.0,18-22,Low Expenses
+Female,21,2.0,Home,Yes,No,No,No,No,Yes,No,Yes,200.0,18-22,Moderate Expenses
+Male,22,3.0,Hostel,No,Yes,Motorcycle,Yes,No,Yes,Unknown,Yes,200.0,18-22,Moderate Expenses
+Female,18,1.0,Home,Yes,No,No,No,No,No,Yes,Yes,150.0,Under 18,Low Expenses
+Male,19,1.0,Home,No,No,No,Unknown,No,Yes,Yes,Unknown,160.0,18-22,Low Expenses
+Male,22,3.0,Home,No,No,Car,No,No,No,Yes,Yes,350.0,18-22,Very High Expenses
+Male,18,2.0,Hostel,No,No,Motorcycle,No,No,Yes,No,No,180.0,Under 18,Moderate Expenses
+Female,18,2.0,Home,No,No,No,No,No,Yes,Yes,No,140.0,Under 18,Low Expenses
+Female,22,4.0,Hostel,Yes,Yes,Car,No,No,No,Yes,Yes,300.0,18-22,Very High Expenses
+Male,22,4.0,Home,No,No,Car,No,No,Yes,No,No,250.0,18-22,High Expenses
+Female,17,1.0,Home,No,No,Car,No,No,No,No,No,250.0,Under 18,High Expenses
+Female,19,2.0,Hostel,No,Unknown,Unknown,No,No,Yes,Yes,No,150.0,18-22,Low Expenses
+Female,23,4.0,Home,No,No,No,No,Unknown,Yes,Yes,Yes,150.0,23-25,Low Expenses
+Female,19,3.0,Home,No,No,Motorcycle,No,No,Yes,Yes,Yes,200.0,18-22,Moderate Expenses
+Male,19,2.0,Hostel,No,Yes,Car,Unknown,No,Yes,Unknown,Yes,300.0,18-22,Very High Expenses
+Female,22,4.0,Home,Yes,Yes,Car,Yes,No,Yes,Yes,No,200.0,18-22,Moderate Expenses
+Male,21,4.0,Home,No,No,Car,Yes,No,No,No,No,150.0,18-22,Low Expenses
+Female,22,4.0,Home,No,Yes,No,No,No,Yes,No,Yes,220.0,18-22,High Expenses
+Male,18,2.0,Home,No,No,Motorcycle,No,No,No,No,Yes,180.0,Under 18,Moderate Expenses
+Female,19,,Hostel,No,No,No,Unknown,No,Yes,Yes,Yes,200.0,18-22,Moderate Expenses
+Male,22,4.0,Home,Yes,No,No,Yes,Yes,Yes,No,Yes,300.0,18-22,Very High Expenses
+Male,18,1.0,Home,Yes,No,No,No,No,Yes,No,Yes,150.0,Under 18,Low Expenses
+Male,18,1.0,Hostel,Yes,No,Motorcycle,No,No,No,No,No,200.0,Under 18,Moderate Expenses
+Female,19,2.0,Home,No,No,No,No,No,Yes,No,No,200.0,18-22,Moderate Expenses
+Male,22,3.0,Home,No,Yes,Unknown,Yes,Yes,No,No,No,150.0,18-22,Low Expenses
+Male,23,4.0,Home,No,Unknown,Car,Yes,No,Yes,Unknown,No,350.0,23-25,Very High Expenses
+Female,19,3.0,Home,No,No,Motorcycle,No,No,Yes,Yes,No,170.0,18-22,Moderate Expenses
+Female,19,2.0,Unknown,Yes,No,Unknown,No,No,No,Yes,No,180.0,18-22,Moderate Expenses
+Male,22,4.0,Hostel,No,No,No,Yes,Unknown,Yes,No,Yes,200.0,18-22,Moderate Expenses
+Female,21,4.0,Home,No,Yes,Motorcycle,Unknown,No,No,Yes,Unknown,300.0,18-22,Very High Expenses
+Male,22,,Hostel,Yes,Yes,Car,No,Unknown,Yes,No,Yes,250.0,18-22,High Expenses
+Female,18,2.0,Home,No,No,Car,Yes,No,Yes,Yes,No,300.0,Under 18,Very High Expenses
+Male,19,2.0,Home,No,No,Car,Yes,Yes,Yes,No,No,250.0,18-22,High Expenses
+Female,22,4.0,Hostel,Yes,Yes,Unknown,No,No,No,Unknown,Unknown,280.0,18-22,Very High Expenses
+Female,18,2.0,Home,No,No,Motorcycle,No,No,Yes,Yes,No,140.0,Under 18,Low Expenses
+Male,19,2.0,Home,No,Yes,Unknown,Yes,Unknown,Yes,Unknown,No,230.0,18-22,High Expenses
+Male,22,4.0,Home,Yes,No,Motorcycle,Yes,Yes,Yes,No,Yes,300.0,18-22,Very High Expenses
+Female,19,3.0,Home,No,No,Car,No,No,Yes,Yes,No,170.0,18-22,Moderate Expenses
+Male,19,2.0,Home,No,Yes,Unknown,Yes,Unknown,Yes,Unknown,No,200.0,18-22,Moderate Expenses
+Male,19,2.0,Home,No,Yes,Unknown,Yes,Unknown,Yes,Unknown,No,150.0,18-22,Low Expenses
